@@ -13,5 +13,10 @@
       "source": "/projects/inkblot/demo/:path*",
       "destination": "/:path*"
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "dependabot/**": false
+    }
+  }
 }
